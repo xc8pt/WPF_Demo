@@ -1,0 +1,38 @@
+﻿<Window x:Class="WPF_Demo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPF_Demo"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid x:Name="myGrid">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="10"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="10"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="10"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="10"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="40"/>
+                <RowDefinition Height="10"/>
+            </Grid.RowDefinitions>
+
+            <Label Grid.Row="1" Grid.Column="2" Content="Title of App" FontSize="40" FontWeight="Bold" Background="Red"/>
+            <Label Grid.Row="2" Grid.Column="2" Content="Sample Text!"/>
+            <Button Grid.Column="2" Content="A" Grid.Row="3"/>
+            <Label Grid.Row="1" Grid.Column="4" Content="A" FontSize="50" Background="#FF00B3FF" FontWeight="Bold" FontFamily="Segoe Print" Foreground="White"/>
+            <Button Grid.Column="4" Content="B" Grid.Row="3" Click="Button_Click"/>
+            <!--<Label Grid.Row="3" Grid.Column="2" Content="A"/>
+            <Label Grid.Row="3" Grid.Column="4" Content="B"/>-->
+        </Grid>
+
+    </Grid>
+</Window>
